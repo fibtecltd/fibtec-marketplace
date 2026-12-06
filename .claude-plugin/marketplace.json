@@ -1,6 +1,6 @@
 {
   "name": "fibtec-marketplace",
-  "description": "Claude Code plugins for Fibtec Limited's products: pyvar (risk computation), ETL Integrator and TenGrade. A catalogue only: each plugin lives and is released in its own repository.",
+  "description": "Claude Code plugins for Fibtec Limited's products: pyvar (risk computation), ETL Integrator, TenGrade and DocuGen. A catalogue only: each plugin lives and is released in its own repository.",
   "owner": {
     "name": "Fibtec Limited",
     "url": "https://www.fibtec.co.uk"
@@ -164,6 +164,16 @@
         "ref": "main"
       },
       "description": "TenGrade: build, publish and manage exams and candidate instances from Claude Code (needs a TenGrade organisation account; publishing and inviting candidates spend organisation credit)."
+    },
+    {
+      "name": "fibtec-docugen",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/fibtecltd/fibtec-docugen-plugin.git",
+        "path": "plugins/fibtec-docugen",
+        "ref": "main"
+      },
+      "description": "DocuGen: check your DocuGen credit and the status and delivery facts of your documentation sessions. Read-only; DocuGen access is by request during the pilot."
     }
   ]
 }

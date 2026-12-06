@@ -1,7 +1,7 @@
 # Fibtec marketplace
 
 A [Claude Code](https://code.claude.com) plugin marketplace for the products of [Fibtec Limited](https://www.fibtec.co.uk):
-pyvar (risk computation), ETL Integrator and TenGrade. It is a **catalogue only**: each plugin lives, is versioned and is
+pyvar (risk computation), ETL Integrator, TenGrade and DocuGen. It is a **catalogue only**: each plugin lives, is versioned and is
 released in its own repository, and this repository just lists where.
 
 ## Add it
@@ -29,17 +29,19 @@ claude plugin install etlgen@fibtec-marketplace
 | `pyvar-arch-api-gateway`, `pyvar-arch-data-ingestion`, `pyvar-arch-compute`, `pyvar-arch-storage`, `pyvar-arch-observability` | pyvar | Architecture notes for people working on the pyvar codebase | Nothing |
 | `etlgen` | ETL Integrator | Generate ETL scripts, REST and GraphQL connectors and webhook handlers | An ETL Integrator account |
 | `tengrade` | TenGrade | Build, publish and manage exams and candidate instances; publishing and inviting candidates spend organisation credit | A TenGrade organisation account |
+| `fibtec-docugen` | DocuGen | Ask Claude Code for your DocuGen credit, where a documentation session is and what it delivered. Read-only: it cannot start a session, spend credit or download your documents | A DocuGen organisation enabled for the pilot (access is by request: [fibtec.co.uk/#contact](https://fibtec.co.uk/#contact)) and an API key with the scope `read`; Claude Code, [uv](https://docs.astral.sh/uv/) and Python 3.11 or later already installed |
 
 ## Good to know
 
 - **Use one marketplace per plugin.** pyvar's own marketplace (`pyvar-marketplace`) lists the same pyvar plugins and stays
   available. If you installed `pyvar-mcp@pyvar-marketplace`, keep it; adding the same plugin from here gives you a second
   copy under a different id. Plugin ids are `plugin@marketplace` and Claude Code has no migration for renaming a marketplace, which is why
-  the old ones are not retired.
+  the old ones are not retired. The DocuGen plugin is also in the Claude plugin directory and in its own repository's marketplace
+  (`fibtec-docugen@fibtec-docugen`): keep whichever you installed it from.
 - **Updates are manual by default.** Third-party marketplaces do not update themselves: run
   `/plugin marketplace update fibtec-marketplace`, or turn on auto-update for it in `/plugin`.
 - **What "installed from here" means.** Entries point at the default branch of each plugin's repository
-  (`pyvar`: `master`, `fibtec-etlgen-plugin` and `fibtec-tengrade-plugin`: `main`), so you get the plugin as released
+  (`pyvar`: `master`; `fibtec-etlgen-plugin`, `fibtec-tengrade-plugin` and `fibtec-docugen-plugin`: `main`), so you get the plugin as released
   there. An entry can be pinned to a commit with `sha` if a stricter policy is wanted.
 - **Trust.** Anthropic does not review third-party marketplaces, and plugins can run code on your machine (MCP servers,
   hooks). Read what you install; every plugin's source is in the public repository named in its entry.
