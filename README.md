@@ -24,7 +24,7 @@ claude plugin install etlgen@fibtec-marketplace
 
 | Plugin | Product | What it does | Needs |
 | --- | --- | --- | --- |
-| `pyvar-mcp` | pyvar | All 385 pyvar functions as Claude Code tools, through the live API | A free pyvar API key ([pyvar.com](https://www.pyvar.com)); Claude Code only (it starts a local `uvx` server) |
+| `pyvar-mcp` | pyvar | All 385 pyvar functions as Claude Code tools, through the live API | Nothing to start: 30 of the functions work with no sign-up, a few calls a day. A free pyvar API key ([pyvar.com](https://www.pyvar.com)) opens every function and raises the limit. Claude Code only (it starts a local `uvx` server, so [uv](https://docs.astral.sh/uv/) must be installed) |
 | `pyvar-market-risk`, `pyvar-credit-risk`, `pyvar-liquidity-risk`, `pyvar-operational-risk`, `pyvar-portfolio-analytics`, `pyvar-regulatory`, `pyvar-derivatives`, `pyvar-alm` | pyvar | Skills that show Claude how to use each risk domain's functions | `pyvar-mcp` for the calls |
 | `pyvar-arch-api-gateway`, `pyvar-arch-data-ingestion`, `pyvar-arch-compute`, `pyvar-arch-storage`, `pyvar-arch-observability` | pyvar | Architecture notes for people working on the pyvar codebase | Nothing |
 | `etlgen` | ETL Integrator | Generate ETL scripts, REST and GraphQL connectors and webhook handlers | An ETL Integrator account |
